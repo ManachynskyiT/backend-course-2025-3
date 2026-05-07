@@ -8,8 +8,16 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "commander": "^14.0.3"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ManachynskyiT/backend-course-2025-3.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ManachynskyiT/backend-course-2025-3/issues"
+  },
+  "homepage": "https://github.com/ManachynskyiT/backend-course-2025-3#readme",
+  "description": ""
 }
